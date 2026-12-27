@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.9110fdf7.css",
-    "main.js": "/static/js/main.d1448bba.js",
+    "main.css": "/static/css/main.37d38128.css",
+    "main.js": "/static/js/main.8ed796be.js",
     "static/js/453.1f1c6b19.chunk.js": "/static/js/453.1f1c6b19.chunk.js",
     "static/media/Circuit_Background.png": "/static/media/Circuit_Background.3dbab6f9d5c86a0bbdb3.png",
     "static/media/cool_dude.jpg": "/static/media/cool_dude.061bf9d884a44159dd23.jpg",
@@ -9,16 +9,16 @@
     "static/media/Brushless_Controller.jpg": "/static/media/Brushless_Controller.053be38b5eae7bc7a369.jpg",
     "static/media/MCU_Routing.png": "/static/media/MCU_Routing.26566224b4aae9c758f4.png",
     "static/media/Decode_Logic.png": "/static/media/Decode_Logic.2cc96a507e4b5f0d02d5.png",
+    "static/media/Acoustic_Modem.jpg": "/static/media/Acoustic_Modem.b4da5dba38531fff04c4.jpg",
+    "static/media/MS_Teams_Nameplate.jpg": "/static/media/MS_Teams_Nameplate.e09e6c9ed32d671f316c.jpg",
     "static/media/chip.png": "/static/media/chip.9f91a43dab1cce0f2230.png",
-    "static/media/Acoustic_Modem.svg": "/static/media/Acoustic_Modem.aa2b6e079cdcf9f936cb3549d7a4eeff.svg",
-    "static/media/MS_Teams_Nameplate.svg": "/static/media/MS_Teams_Nameplate.7cd8e238191bd1f3b96609a82ffb5599.svg",
     "index.html": "/index.html",
-    "main.9110fdf7.css.map": "/static/css/main.9110fdf7.css.map",
-    "main.d1448bba.js.map": "/static/js/main.d1448bba.js.map",
+    "main.37d38128.css.map": "/static/css/main.37d38128.css.map",
+    "main.8ed796be.js.map": "/static/js/main.8ed796be.js.map",
     "453.1f1c6b19.chunk.js.map": "/static/js/453.1f1c6b19.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.9110fdf7.css",
-    "static/js/main.d1448bba.js"
+    "static/css/main.37d38128.css",
+    "static/js/main.8ed796be.js"
   ]
 }
