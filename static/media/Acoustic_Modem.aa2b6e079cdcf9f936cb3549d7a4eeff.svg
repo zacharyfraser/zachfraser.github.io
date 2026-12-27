@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Stylized illustration of an underwater acoustic modem board inside a subsea pressure vessel">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="44%" r="78%">
+      <stop offset="0%" stop-color="#10405f"/>
+      <stop offset="52%" stop-color="#081d35"/>
+      <stop offset="100%" stop-color="#040a15"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9be2ff"/>
+      <stop offset="55%" stop-color="#4da3ff"/>
+      <stop offset="100%" stop-color="#2f7df6"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#123a56"/>
+      <stop offset="100%" stop-color="#0a2237"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4da3ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4da3ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1000" fill="url(#bg)"/>
+
+  <!-- acoustic wave rings -->
+  <g fill="none" stroke="#7dd3fc" stroke-width="2.5">
+    <circle cx="500" cy="455" r="150" opacity="0.38"/>
+    <circle cx="500" cy="455" r="225" opacity="0.26"/>
+    <circle cx="500" cy="455" r="300" opacity="0.18"/>
+    <circle cx="500" cy="455" r="380" opacity="0.12"/>
+    <circle cx="500" cy="455" r="465" opacity="0.07"/>
+  </g>
+  <circle cx="500" cy="455" r="320" fill="url(#glow)" filter="url(#soft)"/>
+
+  <!-- sine wave / signal traces -->
+  <g fill="none" stroke="#7dd3fc" stroke-width="3" opacity="0.35">
+    <path d="M0 805 C 55 770, 95 840, 150 805 S 245 770, 300 805 S 395 840, 450 805 S 545 770, 600 805 S 695 840, 750 805 S 845 770, 900 805 S 965 835, 1000 805"/>
+    <path d="M0 845 C 55 815, 95 875, 150 845 S 245 815, 300 845 S 395 875, 450 845 S 545 815, 600 845 S 695 875, 750 845 S 845 815, 900 845 S 965 870, 1000 845" opacity="0.6"/>
+    <path d="M0 885 C 55 860, 95 910, 150 885 S 245 860, 300 885 S 395 910, 450 885 S 545 860, 600 885 S 695 910, 750 885 S 845 860, 900 885 S 965 905, 1000 885" opacity="0.3"/>
+  </g>
+
+  <!-- subsea pressure vessel -->
+  <circle cx="500" cy="455" r="252" fill="#07172a" stroke="#2b678f" stroke-width="4"/>
+  <circle cx="500" cy="455" r="228" fill="none" stroke="#7dd3fc" stroke-width="1.5" opacity="0.35" stroke-dasharray="6 10"/>
+
+  <!-- mixed-signal PCB -->
+  <rect x="332" y="318" width="336" height="274" rx="20" fill="url(#board)" stroke="url(#accent)" stroke-width="3"/>
+  <!-- analog front-end traces -->
+  <g stroke="#7dd3fc" stroke-width="3" fill="none" opacity="0.85">
+    <path d="M352 366 H430 V392 H468"/>
+    <path d="M352 406 H448 V414 H468"/>
+    <path d="M352 446 H448 V436 H468"/>
+    <path d="M352 486 H430 V458 H468"/>
+    <path d="M648 366 H570 V392 H532"/>
+    <path d="M648 406 H552 V414 H532"/>
+    <path d="M648 446 H552 V436 H532"/>
+    <path d="M648 486 H570 V458 H532"/>
+  </g>
+  <g fill="#9be2ff">
+    <rect x="340" y="358" width="16" height="16" rx="3"/>
+    <rect x="340" y="398" width="16" height="16" rx="3"/>
+    <rect x="340" y="438" width="16" height="16" rx="3"/>
+    <rect x="340" y="478" width="16" height="16" rx="3"/>
+    <rect x="644" y="358" width="16" height="16" rx="3"/>
+    <rect x="644" y="398" width="16" height="16" rx="3"/>
+    <rect x="644" y="438" width="16" height="16" rx="3"/>
+    <rect x="644" y="478" width="16" height="16" rx="3"/>
+  </g>
+  <!-- MCU / DSP -->
+  <rect x="438" y="384" width="124" height="124" rx="14" fill="#0a1c2f" stroke="#4da3ff" stroke-width="3"/>
+  <rect x="460" y="406" width="80" height="80" rx="8" fill="#123a56" stroke="#7dd3fc" stroke-width="2"/>
+  <g fill="#7dd3fc" opacity="0.85">
+    <circle cx="476" cy="422" r="4"/>
+    <circle cx="524" cy="422" r="4"/>
+    <circle cx="476" cy="470" r="4"/>
+    <circle cx="524" cy="470" r="4"/>
+  </g>
+  <path d="M478 440 H484 V434 H490 V446 H496 V434 H502 V448 H508 V438 H514 V444 H522" fill="none" stroke="#9be2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- board connectors -->
+  <rect x="442" y="566" width="44" height="16" rx="4" fill="#4da3ff"/>
+  <rect x="500" y="566" width="60" height="16" rx="4" fill="#2f7df6"/>
+
+  <!-- labels -->
+  <text x="500" y="812" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="7" fill="#dff2ff">ACOUSTIC MODEM</text>
+  <text x="500" y="852" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="4" fill="#7dd3fc" opacity="0.9">4-CH · 192 kHz · LOW-POWER DSP</text>
+</svg>
